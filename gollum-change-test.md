@@ -1,1 +1,1 @@
-kbt is an annoying pain in my ass
+echo kbt is an annoying pain in my ass
