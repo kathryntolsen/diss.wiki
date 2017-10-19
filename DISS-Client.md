@@ -1,30 +1,33 @@
 A graphical support client with a start page similar to Microsoft(R) Windows(TM) Help and Support Center programmed in Python fully integrated cleanly with all our Desktop Environments, that can fallback with most its core functionality to a text based interface. 
 
+## Status
+To Do.
+
 # Frontends APIs
 
 ## UI
-+ [[Curses|DISS-Curses-UI]]  
-+ [[GTK|DISS-GTK-UI]]  
-+ [[Readline|DISS-Readline-UI]]  
-+ [[QT|DISS-QT-UI]]  
++ [[Curses|Module-Curses-UI]]  
++ [[GTK|Module-GTK-UI]]  
++ [[Readline|Module-Readline-UI]]  
++ [[QT|Module-QT-UI]]  
 
 ## Integrated tool APIs
-+ [[Bug Reporter|DISS-Bug-Reporter]]  
-+ [[Chat Client|DISS-Chat-Client]]  
-+ [[Diagnostic Trees|DISS-Diagnostic-Trees]]  
-+ [[Screenshot Tool|DISS-Screenshot-Tool]]  
++ [[Bug Reporter|Module-Bug-Reporter]]  
++ [[Chat Client|Module-Chat-Client]]  
++ [[Diagnostic Trees|Module-Diagnostic-Trees]]  
++ [[Screenshot Tool|Module-Screenshot-Tool]]  
 
 # Backend APIs
 
 ## Diagnostics
-+ [[DISS Command Executor|DISS-Command-Executor]]  
-+ [[DISS Config File Checker|DISS-Config-File-Checker-Backend]]  
-+ [[DISS Diagnostic Tree Backend|DISS-Diagnostic-Trees-Backend]]  
-+ [[DISS Logs Backend|DISS-Logs-Backend]]  
++ [[DISS Command Executor|Module-Command-Executor]]  
++ [[DISS Config File Checker|Module-Backend-Config-Checker]]  
++ [[DISS Diagnostic Tree Backend|Module-Backend-Diagnostic-Trees]]  
++ [[DISS Logs Backend|Module-Backend-Logs]]  
 
 ## Documentation
-+ [[Debian Manpages Backend|DISS-Manpages-Backend]]  
-+ [[Debian Wiki Backend|DISS-Wiki-Backend]]  
++ [[Debian Manpages Backend|Module-Backend-Manpages]]  
++ [[Debian Wiki Backend|Module-Backend-Wiki]]  
 
 ## Support
 + [[Debian Bug Tracking System (BTS)|DISS-BTS-Backend]]  
