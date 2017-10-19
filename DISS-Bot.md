@@ -4,8 +4,8 @@ An IRC bot for interfacing with the DISS Client & DISS Tracker, to facilitate no
 To Do.
 
 # Bot Modules
-+ [[Command Parser|DISSBot-Command-Parser]]  
-+ [[HTTP Server|DISSBot-HTTPd]]  
-+ [[IRC Socket|DISSBot-IRC]]  
++ [[Command Parser|DISSBot-Parser-Module]]  
++ [[HTTP Server|DISSBot-HTTPd-Module]]  
++ [[IRC Socket|DISSBot-IRC-Module]]  
 
 
