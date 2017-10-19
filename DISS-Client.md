@@ -19,7 +19,7 @@ A graphical support client with a start page similar to Microsoft(R) Windows(TM)
 ## Diagnostics
 + [[DISS Command Executor|DISS-Command-Executor]]  
 + [[DISS Config File Checker|DISS-Config-File-Checker-Backend]]  
-+ [[DISS Diagnostic Tree Backend]DISS-Diagnostic-Trees-Backend]]  
++ [[DISS Diagnostic Tree Backend|DISS-Diagnostic-Trees-Backend]]  
 + [[DISS Logs Backend|DISS-Logs-Backend]]  
 
 ## Documentation
