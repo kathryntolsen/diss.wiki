@@ -1,6 +1,6 @@
 A graphical support client with a start page similar to Microsoft(R) Windows(TM) Help and Support Center programmed in Python fully integrated cleanly with all our Desktop Environments, that can fallback with most its core functionality to a text based interface. 
 
-# Frontends  
+# Frontends APIs
 
 ## UI
 +[[Curses]DISS-Curses-UI]  
