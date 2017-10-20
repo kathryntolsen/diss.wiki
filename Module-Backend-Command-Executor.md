@@ -1,4 +1,4 @@
-A [[DISS Client|DISS-Client]] backend for running commands from [[DISS Diagnostic Trees|DISS-Diagnostic-Trees]], to aid in [[Self-Help Diagnostics|Module-Self-Help-Diagnostics]] and compile [[reports|Module-Reports].
+A [[DISS Client|DISS-Client]] backend for running commands from [[DISS Diagnostic Trees|DISS-Diagnostic-Trees]], to aid in [[Self-Help Diagnostics|Module-Self-Help-Diagnostics]] and compile [[reports|Module-Reports]].
 
 # Status
 To Do.
