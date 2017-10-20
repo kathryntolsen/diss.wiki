@@ -14,7 +14,7 @@ To Do.
 ## Integrated tool APIs
 + [[Bug Reporter|Module-Bug-Reporter]]  
 + [[Chat Client|Module-Chat-Client]]  
-+ [[Diagnostic Trees|Module-Diagnostic-Trees]]  
++ [[Diagnostic Trees|DISS-Diagnostic-Trees]]  
 + [[Screenshot Tool|Module-Screenshot-Tool]]  
 
 # Backend APIs
