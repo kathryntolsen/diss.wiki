@@ -11,15 +11,16 @@ To Do.
 + [[Readline|Module-Readline-UI]]  
 + [[QT|Module-QT-UI]]  
 
-## Integrated tool APIs
+## Integrated tools
 + [[Bug Reporter|Module-Bug-Reporter]]   
-+ [[Diagnostic Trees|Module-Diagnostic-Trees]]  
-+ [[Screenshot Tool|Module-Screenshot-Tool]]  
++ [[Chat Client|DISS-Chat-Client]]
++ [[Screenshot Tool|Module-Screenshot-Tool]] 
++ [[Self-Help Diagnostics|Module-Self-Help-Diagnostics]] 
 
 # Backend APIs
 
 ## Diagnostics
-+ [[DISS Command Executor|Module-Command-Executor]]  
++ [[DISS Command Executor|Module-Backend-Command-Executor]]  
 + [[DISS Config File Checker|Module-Backend-Config-Checker]]  
 + [[DISS Diagnostic Tree Backend|Module-Backend-Diagnostic-Trees]]  
 + [[DISS Logs Backend|Module-Backend-Logs]]  
@@ -29,11 +30,11 @@ To Do.
 + [[Debian Wiki Backend|Module-Backend-Wiki]]  
 
 ## Support
-+ [[Debian Bug Tracking System (BTS)|Module-BTS-Backend]]  
++ [[Debian Bug Tracking System (BTS)|Module-Backend-BTS]]  
 + [[Debian Chat (IRC)|DISS-Chat-Client]]  
-+ [[Debian Forums|Module-Forums-Backend]]  
-+ [[Debian Mailing Lists (l.d.o)|Module-Mailing-Lists-Backend]]  
++ [[Debian Forums|Module-Backend-Forums]]  
++ [[Debian Mailing Lists (l.d.o)|Module-Backend-Mailing-Lists]]  
 
 ## Tracking
-+ [[DISS IRC Bot|Module-IRC-Bot-Backend]]  
-+ [[DISS Tracker|Module-Tracker-Backend]]
++ [[DISS IRC Bot|Module-Backend-IRC-Bot]]  
++ [[DISS Tracker|Module-Backend-Tracker]]
