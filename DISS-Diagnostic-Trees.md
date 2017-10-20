@@ -1,4 +1,4 @@
-The DISS Diagnostic Trees are XML files that define a particular issue scope and various diagnostic information pertaining to that scope. Diagnostic Trees not only define commands like sound tests, and how to gather information, but also how to format that information in the report. Furthermore diagnostic trees are able to link to one another and inherit formatting and diagnostic commands from one another.
+The DISS Diagnostic Trees are XML files that define a particular issue scope and various diagnostic information pertaining to that scope. Diagnostic Trees not only define commands like sound tests, and how to gather information, but also how to format that information in the [[report|Module-Reports]]. Furthermore diagnostic trees are able to link to one another and inherit formatting and diagnostic commands from one another.
 
 # Scopes
 
@@ -19,4 +19,4 @@ Diagnostic trees that broadly apply to the type of issue such as:
 + etc.
 
 ## Package
-Diagnostic trees specific to individual packages that identify where their config files are kept, how the maintainer wants reports formatted, what information the maintainer wants in those reports, and what commands the maintainer would like you to run, or things the maintainer would like you to try before filing a report.
+Diagnostic trees specific to individual packages that identify where their config files are kept, how the maintainer wants [[reports|Module-Reports]] formatted, what information the maintainer wants in those [[reports|Module-Reports]], and what commands the maintainer would like you to run, or things the maintainer would like you to try before filing a [[report|Module-Reports]].
