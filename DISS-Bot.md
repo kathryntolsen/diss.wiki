@@ -4,8 +4,8 @@ An IRC bot for interfacing with the [[DISS Client|DISS-Client]] & [[DISS Tracker
 To Do.
 
 # Bot Modules
-+ [[Command Parser|DISSBot-Parser-Module]]  
-+ [[HTTP Server|DISSBot-HTTPd-Module]]  
-+ [[IRC Socket|DISSBot-IRC-Module]]  
++ [[Command Parser|Module-Bot-Command-Parser]]  
++ [[HTTP Server|Module-HTTPd]]  
++ [[IRC Socket|Module-IRC]]  
 
 
