@@ -3,7 +3,7 @@
 The purpose of this wiki is to lay out the design ideas, goals, challenges, and caveats of the various elements of this project and to post information relevant to the developers. For an overview of the project see the [Project Webpage](https://kathryntolsen.github.io/diss).
 
 # Contribution
-Please by all means if you take interest in this idea, feel free to help us make it happen. We can use all sorts of help at this point. If you want access to the repository, contact us in #diss on chat.freenode.net, you can use the [web client](http://webchat.freenode.net) if you do not have an IRC client. Help us flesh out the ideas on the Wiki and if you can, help us code some of the modules listed here and commit them to the repository.
+Please by all means if you take interest in this idea, feel free to help us make it happen. We can use all sorts of help at this point. If you want access to the repository, contact us in #diss on chat.freenode.net, you can use the [web client](http://webchat.freenode.net/?randomnick=1&channels=%23diss&prompt=1&uio=d4) if you do not have an IRC client. Help us flesh out the ideas on the Wiki and if you can, help us code some of the modules listed here and commit them to the repository.
 
 ## Core Components of the Debian Integrated Software System
 + [[DISS Bot|DISS-Bot]]
