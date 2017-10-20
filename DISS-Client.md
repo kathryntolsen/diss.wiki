@@ -30,11 +30,11 @@ To Do.
 + [[Debian Wiki Backend|Module-Backend-Wiki]]  
 
 ## Support
-+ [[Debian Bug Tracking System (BTS)|DISS-BTS-Backend]]  
-+ [[Debian Chat (IRC)|DISS-IRC-Backend]]  
-+ [[Debian Forums|DISS-Forums-Backend]]  
-+ [[Debian Mailing Lists (l.d.o)|DISS-Mailing-Lists-Backend]]  
++ [[Debian Bug Tracking System (BTS)|Module-BTS-Backend]]  
++ [[Debian Chat (IRC)|DISS-Chat-Client]]  
++ [[Debian Forums|Module-Forums-Backend]]  
++ [[Debian Mailing Lists (l.d.o)|Module-Mailing-Lists-Backend]]  
 
 ## Tracking
-+ [[DISS IRC Bot|DISS-IRC-Bot-Backend]]  
-+ [[DISS Tracker|DISS-Tracker-Backend]]
++ [[DISS IRC Bot|Module-IRC-Bot-Backend]]  
++ [[DISS Tracker|Module-Tracker-Backend]]
