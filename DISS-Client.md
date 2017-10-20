@@ -38,3 +38,6 @@ To Do.
 ## Tracking
 + [[DISS IRC Bot|Module-Backend-IRC-Bot]]  
 + [[DISS Tracker|Module-Backend-Tracker]]
+
+# Other
+It may simplify initial testing to have modules for picpaste.com and paste.debian.net but its still up for debate if these will be used in the long-term or if the [[Tracker|DISS-Tracker]] will store this data or only metadata pointing to various [[reports|Module-Reports]], bugs, forum threads, mailing-list threads, chat logs, etc. that belong to a particular issue.
