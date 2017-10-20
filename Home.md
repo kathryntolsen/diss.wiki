@@ -7,6 +7,7 @@ Please by all means if you take interest in this idea, feel free to help us make
 
 ## Core Components of the Debian Integrated Software System
 + [[DISS Bot|DISS-Bot]]
++ [[DISS Chat Client|DISS-Chat-Client]]
 + [[DISS Client|DISS-Client]]
 + [[DISS Diagnostic Trees|DISS-Diagnostic-Trees]]
 + [[DISS Tracker|DISS-Tracker]]
