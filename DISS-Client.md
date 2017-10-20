@@ -12,9 +12,8 @@ To Do.
 + [[QT|Module-QT-UI]]  
 
 ## Integrated tool APIs
-+ [[Bug Reporter|Module-Bug-Reporter]]  
-+ [[Chat Client|Module-Chat-Client]]  
-+ [[Diagnostic Trees|DISS-Diagnostic-Trees]]  
++ [[Bug Reporter|Module-Bug-Reporter]]   
++ [[Diagnostic Trees|Module-Diagnostic-Trees]]  
 + [[Screenshot Tool|Module-Screenshot-Tool]]  
 
 # Backend APIs
