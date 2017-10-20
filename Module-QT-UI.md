@@ -1,4 +1,4 @@
-A QT User Interface module for the [[DISS Client|DISS-Client]]/
+A QT User Interface module for the [[DISS Client|DISS-Client]].
 
 ## Status
 To Do.
