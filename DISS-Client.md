@@ -21,7 +21,7 @@ To Do.
 
 ## Diagnostics
 + [[DISS Command Executor|Module-Backend-Command-Executor]]  
-+ [[DISS Config File Checker|Module-Backend-Config-Checker]]  
++ [[DISS Config File Checker|Module-Backend-Config]]  
 + [[DISS Diagnostic Tree Backend|Module-Backend-Diagnostic-Trees]]  
 + [[DISS Logs Backend|Module-Backend-Logs]]  
 
